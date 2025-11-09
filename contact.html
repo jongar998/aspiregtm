@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - AspireGTM</title>
+  <meta name="description" content="Start your next launch with clarity. Get in touch with AspireGTM.">
+  
+  <link rel="icon" type="image/png" href="/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="/" class="logo">
+          <img src="/images/logo.png" alt="AspireGTM Logo" style="background: white; padding: 4px; border-radius: 4px;">
+          AspireGTM
+        </a>
+        <button class="mobile-menu-toggle" aria-label="Toggle menu">☰</button>
+        <ul class="nav-links">
+          <li><a href="/">Home</a></li>
+          <li><a href="/modules.html">Modules</a></li>
+          <li><a href="/plays.html">Plays</a></li>
+          <li><a href="/insights.html">Insights</a></li>
+          <li><a href="/cases.html">Cases</a></li>
+          <li><a href="/approach.html">Approach</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Start Your Next Launch with Clarity</h1>
+        <p>Let's talk about what you're building and how we can help.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section">
+    <div class="container">
+      <div style="max-width: 700px; margin: 0 auto;">
+        
+        <form id="contact-form" action="https://formspree.io/f/xovyalol" method="POST">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="company">Company *</label>
+            <input type="text" id="company" name="company" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Tell us about your GTM challenge, upcoming launch, or what you're trying to achieve..."></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+        </form>
+        
+        <div style="margin-top: var(--spacing-xl); padding-top: var(--spacing-xl); border-top: 1px solid var(--color-border); text-align: center;">
+          <p style="color: var(--color-gray); font-size: 0.875rem;">
+            We operate discreetly. References and case details available under NDA.
+          </p>
+          <p style="color: var(--color-gray); font-size: 0.875rem; margin-bottom: 0;">
+            ✉️ <a href="mailto:jg@jongarside.com" style="color: var(--color-accent);">jg@jongarside.com</a>
+          </p>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 AspireGTM. Powered by The Clarity Collective.</p>
+      <p class="footer-tagline">Clarity from complexity. Strategy that ships.</p>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
